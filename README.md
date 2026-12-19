@@ -1,7 +1,7 @@
 
 <h1 align="center">👋 Hi, I'm Sakshi Selokar</h1>
 
-<h3 align="center">📊 Aspiring Data Analyst | Python • SQL • Power BI • Excel</h3>
+<h3 align="center">📊  Data Analyst | Python • SQL • Power BI • Excel • Machine Learning • GenAI</h3>
 
 <p align="center">
   <b>Turning Data into Insights</b>
@@ -14,9 +14,9 @@
 - 🎓 MCA Student
 - 📍 India
 - 📊 Interested in Data Analytics and Business Intelligence
-- 🌱 Currently learning Python, SQL, Power BI and Machine Learning
+- 🌱 Currently learning Python, SQL, Power BI, Machine Learning and GenAI
 - 💡 Interested in solving real-world problems using data
-- 🎯 Looking for Entry-Level IT and Data Analyst Opportunities
+- 🎯 Looking for Entry-Level IT and Data Analyst and AIML Opportunities
 
 ---
 
