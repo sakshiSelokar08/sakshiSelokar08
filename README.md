@@ -58,11 +58,6 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshiSelokar08&layout=compact&theme=tokyonight" height="160"/>
 </p>
 
----
-
-## 📜 Certifications & Achievements
-
-*Certifications will be added here soon.*
 
 ---
 
