@@ -13,7 +13,7 @@
 
 - 🎓 MCA Student
 - 📍 India
-- 📊 Interested in Data Analytics and Business Intelligence
+- 📊 Interested in Data Analytics and Machine Learning Engineering
 - 🌱 Currently learning Python, SQL, Power BI, Machine Learning and GenAI
 - 💡 Interested in solving real-world problems using data
 - 🎯 Looking for Entry-Level IT and Data Analyst and AIML Opportunities
