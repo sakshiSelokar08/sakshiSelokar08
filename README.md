@@ -11,12 +11,14 @@
 
 ## 🚀 About Me
 
-- 🎓 MCA Student
-- 📍 India
-- 📊 Interested in Data Analytics and Machine Learning Engineering
-- 🌱 Currently learning Python, SQL, Power BI, Machine Learning and GenAI
-- 💡 Interested in solving real-world problems using data
-- 🎯 Looking for Entry-Level IT and Data Analyst and AIML Opportunities
+- 🎓 Computer Science Graduate (BCS C/S) |  Master of Computer Application (MCA)
+- 📊  Data Analyst with an interest in Machine Learning and AI
+- 💻 Skilled in Python, SQL, Excel and Power BI
+- 📈 Interested in Data Cleaning, Exploratory Data Analysis (EDA), Data Visualization and Predictive Modeling
+- 🤖 Exploring Machine Learning and Generative AI
+- 💡 Passionate about transforming raw data into meaningful insights and solving real-world problems
+- 🌱 Continuously learning and building hands-on projects
+- 🎯 Open to Entry-Level opportunities in Data Analytics, Data Science and AI/ML
 
 ---
 
@@ -73,6 +75,7 @@
 - Python for Data Analytics
 - Machine Learning
 - Generative AI
+- Agentic AI
 
 ---
 
