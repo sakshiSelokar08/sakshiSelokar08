@@ -47,7 +47,14 @@
 
 ## 📂 Featured Projects
 
-*Projects will be added here soon.*
+### 🏠 1. Bengaluru House Price Prediction
+
+- **Description:** Developed a Machine Learning model to predict house prices in Bengaluru based on location, total square feet, BHK and bathroom details.
+- **Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
+- **Models Used:** Linear Regression, Ridge Regression, Lasso Regression, Decision Tree Regression.
+- **Key Skills:** Data Cleaning, Exploratory Data Analysis (EDA), Feature Engineering, Model Training and Evaluation.
+
+🔗 **[View Project on GitHub](https://github.com/sakshiSelokar08/-Bengaluru-House-Price-Prediction)**
 
 ---
 
@@ -63,8 +70,6 @@
 
 ## 📚 Currently Learning
 
-- Advanced SQL
-- Power BI
 - Python for Data Analytics
 - Machine Learning
 - Generative AI
