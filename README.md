@@ -58,6 +58,15 @@
 
 🔗 **[View Project on GitHub](https://github.com/sakshiSelokar08/-Bengaluru-House-Price-Prediction)**
 
+### 🤖 2. AI Interview Simulator
+
+- **Description:** Developed an AI-powered technical interview preparation application that generates personalized interview questions and evaluates candidate answers using Google Gemini.
+- **Technologies:** Python, Streamlit, LangChain, Google Gemini, PyMuPDF, ReportLab.
+- **Key Features:** Resume-based question generation, multiple job roles, adjustable interview difficulty, AI-based answer evaluation, scoring and feedback, downloadable PDF interview reports.
+- **Key Skills:** Generative AI Integration, Prompt Engineering, Python Development, PDF Text Extraction, LLM Integration, Text Similarity and Duplicate Question Detection.
+
+🔗 [**View Project on GitHub**](https://github.com/sakshiSelokar08/AI_Interview_Simulator)
+
 ---
 
 ## 📊 GitHub Statistics
